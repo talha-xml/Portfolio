@@ -53,10 +53,10 @@ const Home = () => {
       <div className="background-blob blob2"></div>
       <div className="hero-container">
         <div className="hero-content">
-          <div className="availability">
+          {/* <div className="availability">
             <span className="status-dot"></span>
             Available for Internships & Opportunities
-          </div>
+          </div> */}
           <p className="hero-greeting">Hello, I'm</p>
           <h1 className="hero-title">
             Muhammad Talha <span>Faizan</span>
