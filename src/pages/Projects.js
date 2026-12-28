@@ -57,7 +57,7 @@ function Projects() {
         'Parcel'
       ],
       github: 'https://github.com/talha-xml/pakvista-cicd',
-      website: 'https://pakvista-dev-yey4.onrender.com/swat.html',
+      website: 'https://pakvista-dev-yey4.onrender.com/',
       categories: ['DevOps']
     },
 
