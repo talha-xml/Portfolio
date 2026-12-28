@@ -56,6 +56,8 @@ function Projects() {
         'Stylelint',
         'Parcel'
       ],
+      github: 'https://github.com/talha-xml/pakvista-cicd',
+      website: 'https://pakvista-dev-yey4.onrender.com/swat.html',
       categories: ['DevOps']
     },
 
