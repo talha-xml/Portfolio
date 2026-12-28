@@ -5,14 +5,7 @@ import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa';
 function Projects() {
   const [activeFilter, setActiveFilter] = useState('Show All');
 
-  const filterCategories = [
-    'Show All',
-    'Web Development',
-    'Full-Stack',
-    'DevOps',
-    'AI',
-    'Others'
-  ];
+  const filterCategories = ['Show All', 'Web Development', 'Full-Stack', 'DevOps', 'AI', 'Others'];
 
   const projects = [
     {
@@ -45,6 +38,57 @@ function Projects() {
       categories: ['Web Development', 'Full-Stack', 'AI']
     },
     {
+      title: 'DevOps',
+      subtitle: 'PakVista - Static Webhosting',
+      description:
+        "This project builds PakVista, a containerized tourism website showcasing Pakistan's top five destinations using HTML5 and CSS3. It implements production-grade CI/CD with GitFlow, Docker, and GitHub Actions across development, staging, and production environments. Deployed automatically to Render with automated linting, versioned images, and secrets management.",
+      technologies: [
+        'HTML5',
+        'CSS3',
+        'Docker',
+        'Nginx Alpine',
+        'Docker Hub',
+        'GitHub Actions',
+        'Git',
+        'GitFlow',
+        'Render',
+        'HTMLHint',
+        'Stylelint',
+        'Parcel'
+      ],
+      categories: ['DevOps']
+    },
+
+    {
+      title: 'Compiler Construction',
+      subtitle: 'Compiler Phase I & Phase II Implementation',
+      description:
+        'This project involves implementing a compiler for a custom programming language, covering both Phase I and Phase II of compiler construction. It includes lexical analysis, syntax parsing, semantic analysis, symbol table management, error handling, and intermediate code generation to demonstrate the complete compilation process.',
+      technologies: ['C', 'Flex', 'Bison', 'Lexical Analyzer', 'Parser'],
+      github: 'https://github.com/talha-xml/Compiler-Construction-Project',
+      categories: ['Others']
+    },
+
+    {
+      title: 'Hadoop Inverted Index',
+      subtitle: 'Parallel & Distributed Computing Project',
+      description:
+        'This project implements an inverted index using Hadoop and MapReduce for efficient retrieval of documents based on their content. The project demonstrates the use of distributed computing techniques to process large datasets and build an index that allows for fast search and retrieval of information. Testes on 50+ eBooks.',
+      technologies: ['Python', 'Hadoop', 'MapReduce', 'Big Data'],
+      github: 'https://github.com/talha-xml/PDC-Project-InvertedIndex',
+      categories: []
+    },
+    {
+      title: 'Computer & Communication Networks',
+      subtitle: 'Business System Simulation',
+      description:
+        'This project designs a multi-base enterprise network in Cisco Packet Tracer with VLAN segmentation, DHCP, and inter-VLAN routing. The project demonstrates Router-on-a-Stick and RIPv2 to connect five bases securely and efficiently. Tested with end-to-end pings across all bases.',
+      technologies: ['Cisco Packet Tracer', 'Network Simulation', 'TCP/IP'],
+      github: 'https://github.com/talha-xml/Computer-Networks-Project',
+      categories: ['Others']
+    },
+
+    {
       title: 'Risuto',
       subtitle: 'Anime Tracker',
       description:
@@ -76,55 +120,6 @@ function Projects() {
       github: 'https://github.com/talha-xml/PokeDex',
       website: 'https://pokedex-xk5m.onrender.com/',
       categories: ['Web Development']
-    },
-    {
-      title: 'DevOps',
-      subtitle: 'PakVista - Static Webhosting',
-      description:
-        "This project builds PakVista, a containerized tourism website showcasing Pakistan's top five destinations using HTML5 and CSS3. It implements production-grade CI/CD with GitFlow, Docker, and GitHub Actions across development, staging, and production environments. Deployed automatically to Render with automated linting, versioned images, and secrets management.",
-      technologies: [
-        'HTML5',
-        'CSS3',
-        'Docker',
-        'Nginx Alpine',
-        'Docker Hub',
-        'GitHub Actions',
-        'Git',
-        'GitFlow',
-        'Render',
-        'HTMLHint',
-        'Stylelint',
-        'Parcel'
-      ],
-      categories: ['DevOps']
-    },
-    {
-      title: 'Compiler Construction',
-      subtitle: 'Compiler Phase I & Phase II Implementation',
-      description:
-        'This project involves implementing a compiler for a custom programming language, covering both Phase I and Phase II of compiler construction. It includes lexical analysis, syntax parsing, semantic analysis, symbol table management, error handling, and intermediate code generation to demonstrate the complete compilation process.',
-      technologies: ['C', 'Flex', 'Bison', 'Lexical Analyzer', 'Parser'],
-      github: 'https://github.com/talha-xml/Compiler-Construction-Project',
-      categories: ['Others']
-    },
-
-    {
-      title: 'Hadoop Inverted Index',
-      subtitle: 'Parallel & Distributed Computing Project',
-      description:
-        'This project implements an inverted index using Hadoop and MapReduce for efficient retrieval of documents based on their content. The project demonstrates the use of distributed computing techniques to process large datasets and build an index that allows for fast search and retrieval of information. Testes on 50+ eBooks.',
-      technologies: ['Python', 'Hadoop', 'MapReduce', 'Big Data'],
-      github: 'https://github.com/talha-xml/PDC-Project-InvertedIndex',
-      categories: []
-    },
-    {
-      title: 'Computer & Communication Networks',
-      subtitle: 'Business System Simulation',
-      description:
-        'This project designs a multi-base enterprise network in Cisco Packet Tracer with VLAN segmentation, DHCP, and inter-VLAN routing. The project demonstrates Router-on-a-Stick and RIPv2 to connect five bases securely and efficiently. Tested with end-to-end pings across all bases.',
-      technologies: ['Cisco Packet Tracer', 'Network Simulation', 'TCP/IP'],
-      github: 'https://github.com/talha-xml/Computer-Networks-Project',
-      categories: ['Others']
     }
   ];
 
@@ -237,7 +232,8 @@ function Projects() {
                 {project.unavailable && (
                   <p className="domain-warning">
                     * Note: Remindio.space is the official domain. The "Visit" link above is an
-                    alternative domain; due to a limited hosting plan, processing will be much slower.
+                    alternative domain; due to a limited hosting plan, processing will be much
+                    slower.
                   </p>
                 )}
               </div>
