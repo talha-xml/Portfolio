@@ -122,14 +122,14 @@ const Home = () => {
                 </p>
                 <p className="indent">
                   role:
-                  <span className="string">["Full-Stack Developer", "AI/ML Engineer"]</span>,
+                  <span className="string">["Full-Stack Developer"]</span>,
                 </p>
                 <p className="indent">
-                  stack:<span className="string">["React","FastAPI","PostgreSQL"]</span>,
+                  stack:<span className="string">["MERN", "PERN"]</span>,
                 </p>
                 <p className="indent">
                   cloud:
-                  <span className="string">["Docker","AWS"]</span>,
+                  <span className="string">["Docker","AWS", "Render/Vercel"]</span>,
                 </p>
                 <p className="indent">
                   ai:
